@@ -34,7 +34,7 @@ function Header() {
     <header>
             <div className="col-1">
                 <a href="#">
-                    fixed Sidebar
+                    Dashboard Sidebar
                 </a>
             </div>
             <div className="col-2">
