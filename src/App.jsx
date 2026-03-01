@@ -3,7 +3,7 @@ import React from 'react'
 import Header from "./Header"
 import './App.css'
 import { Skeleton } from "@mui/material"
-export const context = React.createContext()
+export const Context = React.createContext()
 
 function App() {
   const [isHideSidebar, setIsHideSidebar] = React.useState(false)
@@ -13,7 +13,7 @@ function App() {
   }
 
   return (
-    <context.Provider value={values}>
+    <Context.Provider value={values}>
      <Header/>
      <main className="content">
        <Sidebar/>
@@ -32,7 +32,7 @@ function App() {
         />
        </div>
      </main>
-    </context.Provider>
+    </Context.Provider>
   )
 }
 

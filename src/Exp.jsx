@@ -10,6 +10,10 @@ const [toggle, setToggle] = React.useState(false)
         <div className={`${toggle? "item one toggle-div-one " : "item one" } `}></div>
         <div className={`${toggle? "item two toggle-div-two " : "item two" } `}></div>
     </div>
+    <br/>
+    <div>
+      <span>text...</span>
+    </div>
     </>
   )
 }

@@ -14,12 +14,12 @@ import { MdOutlinePersonAddAlt1 } from "react-icons/md";
 import { IoSettingsOutline } from "react-icons/io5";
 import { IoMdLogOut } from "react-icons/io";
 import MenuIcon from '@mui/icons-material/Menu';
-import { context } from './App';
+import { Context } from './App';
 import Divider from '@mui/material/Divider';
 
 
 function Header() {
-    const MyContext = React.useContext(context)
+    const myContext = React.useContext(Context)
     const [anchorEl, setAnchorEl] = React.useState(null)
     const open = Boolean(anchorEl)
     const openHandler = (e)=> {
@@ -38,8 +38,8 @@ function Header() {
                 </a>
             </div>
             <div className="col-2">
-                <IconButton sx={{mr: 1}} onClick={()=> MyContext.setIsHideSidebar(!MyContext.isHideSidebar)}>
-                    {MyContext.isHideSidebar? <MenuIcon/> : <MenuOpenIcon/>}
+                <IconButton sx={{mr: 1}} onClick={()=> myContext.setIsHideSidebar(!myContext.isHideSidebar)}>
+                    {myContext.isHideSidebar? <MenuIcon/> : <MenuOpenIcon/>}
                 </IconButton>
                 <div className='search-box'>
                   <IoSearch/>

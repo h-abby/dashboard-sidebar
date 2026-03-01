@@ -30,7 +30,7 @@ ul {
 .sidebar-wrapper {
   width: 240px;
   padding-top: 70px;
-  height: 100vh;
+  height: 100dvh;
   background-color: var(--white);
   transition: var(--transition);
   flex: 0 0 240px;

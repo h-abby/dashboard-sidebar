@@ -8,12 +8,12 @@ import { FaCartArrowDown } from "react-icons/fa6";
 import { MdMessage } from "react-icons/md";
 import { IoNotifications } from "react-icons/io5";
 import { IoSettingsSharp } from "react-icons/io5";
-import { context } from './App';
+import { Context } from './App';
 
 
 
 function Sidebar() {
-  const MyContext = React.useContext(context)
+  const myContext = React.useContext(Context)
   const [isProdOpen, setIsProdOpen] = React.useState(false);
 
   const rotateClickHandler = (e)=> {
@@ -35,7 +35,7 @@ function Sidebar() {
   }
 
   return (
-    <div className={`${MyContext.isHideSidebar? 'sidebar-wrapper hide' : 'sidebar-wrapper'}`}>
+    <div className={`${myContext.isHideSidebar? 'sidebar-wrapper hide' : 'sidebar-wrapper'}`}>
         <div className="sidebar">
             <ul>
                 <li onClick={(e)=>{rotateClickHandler(e);activeBtnHandler(e)}}>
